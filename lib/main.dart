@@ -5,7 +5,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Supabase.initialize(
     url: 'https://vcxcpoaepsixnhpsenbv.supabase.co/rest/v1/',
-    anonKey: sb_publishable_G2L-DSeCaxnPhRnuOkOzTw_OFlYusLV',
+    anonKey: ' sb_publishable_G2L-DSeCaxnPhRnuOkOzTw_OFlYusLV',
   );
   runApp(const ChangramApp());
 }
